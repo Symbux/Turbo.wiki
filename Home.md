@@ -86,8 +86,8 @@ A list of available features:
 
 ## Future Development
 
-* [ORM](https://www.npmjs.com/package/@symbux/orm) - An ORM for data management in MongoDB and MySQL.
-* [DiscordPlugin](#) - A discord plugin, that offers SSO (single sign on) to discord with built-in bot support using the new slash commands.
-* [Turbo CLI](#) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
-* [UiPlugin](#) - A pre-built Vue based SSR framework for writing user interfaces for the framework (allowing other plugins to extend it).
-* [AuctionPlugin](#) - A plugin to support auction systems, using commission, timed, and live bidding (Extends UI Plugin).
+* [ORM](https://www.npmjs.com/package/@symbux/orm) - An ORM for data management in MongoDB and MySQL (unreleased & not finished).
+* [DiscordPlugin](wiki/Future/Discord) - A discord plugin, that offers SSO (single sign on) to discord with built-in bot support using the new slash commands.
+* [Turbo CLI](wiki/Future/Cli) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
+* [UiPlugin](wiki/Future/Ui) - A pre-built Vue based SSR framework for writing user interfaces for the framework (allowing other plugins to extend it).
+* [AuctionPlugin](wiki/Future/Auction) - A plugin to support auction systems, using commission, timed, and live bidding (Extends UI Plugin).

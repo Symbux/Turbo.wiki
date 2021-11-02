@@ -42,6 +42,8 @@ when the engine starts. These are the ones that are active instances, things lik
 |------|-------------|------|
 | `engine.core` | The main instance of the Turbo engine. | `Engine` |
 | `engine.options` | The options object used to start the engine. | `IOptions` |
+| `engine.auth` | The authentication manager instance. | `Authentication` |
+| `engine.autowire` | The autowire class instance. | `Autowire` |
 | `engine.runner` | The task runner class instance. | `Runner` |
 | `engine.services` | The services manager class instance. | `Services` |
 | `engine.plugin.http` | The instance of the HttpPlugin's service. | `Http.Service` |

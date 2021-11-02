@@ -1,1 +1,1 @@
-Footer.
+[Home](wiki/Home) | [GitHub](https://github.com/Symbux) | [NPM](https://www.npmjs.com/org/symbux)

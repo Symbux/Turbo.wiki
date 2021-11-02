@@ -75,8 +75,8 @@ A list of available features:
 
 | Plugin | Description |
 | --- | --- |
-| [HttpPlugin](Plugins/Http) | The built-in HTTP plugin is based off of [Express](https://www.npmjs.com/package/express). |
-| [WsPlugin](Plugins/Ws) | The built-in WS plugin is based off of [Express-WS](https://www.npmjs.com/package/express-ws), will initialise an express server if the HttpPlugin is not initialised. |
+| [HttpPlugin](HttpPlugin) | The built-in HTTP plugin is based off of [Express](https://www.npmjs.com/package/express). |
+| [WsPlugin](WsPlugin) | The built-in WS plugin is based off of [Express-WS](https://www.npmjs.com/package/express-ws), will initialise an express server if the HttpPlugin is not initialised. |
 
 <br>
 
@@ -86,8 +86,8 @@ A list of available features:
 
 ## Future Development
 
-* [ORM](Future/Orm) - An ORM for data management in MongoDB and MySQL (unreleased & not finished).
-* [DiscordPlugin](Future/Discord) - A discord plugin, that offers SSO (single sign on) to discord with built-in bot support using the new slash commands.
-* [Turbo CLI](Future/Cli) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
-* [UiPlugin](Future/Ui) - A pre-built Vue based SSR framework for writing user interfaces for the framework (allowing other plugins to extend it).
-* [AuctionPlugin](Future/Auction) - A plugin to support auction systems, using commission, timed, and live bidding (Extends UI Plugin).
+* [ORM](OrmPlugin) - An ORM for data management in MongoDB and MySQL (unreleased & not finished).
+* [DiscordPlugin](DiscordPlugin) - A discord plugin, that offers SSO (single sign on) to discord with built-in bot support using the new slash commands.
+* [Turbo CLI](CliPlugin) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
+* [UiPlugin](UiPlugin) - A pre-built Vue based SSR framework for writing user interfaces for the framework (allowing other plugins to extend it).
+* [AuctionPlugin](AuctionPlugin) - A plugin to support auction systems, using commission, timed, and live bidding (Extends UI Plugin).

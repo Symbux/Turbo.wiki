@@ -13,12 +13,12 @@
 
 ### Plugins
 
-* [HttpPlugin](Plugins/Http)
-* [WsPlugin](Plugins/Ws)
+* [HttpPlugin](HttpPlugin)
+* [WsPlugin](WsPlugin)
 ### Future Plans
 
-* [ORM](Future/Orm)
-* [DiscordPlugin](Future/Discord)
-* [Turbo CLI](Future/Cli)
-* [UiPlugin](Future/Ui)
-* [AuctionPlugin](Future/Auction)
+* [ORM](OrmPlugin)
+* [DiscordPlugin](DiscordPlugin)
+* [Turbo CLI](CliPlugin)
+* [UiPlugin](UiPlugin)
+* [AuctionPlugin](AuctionPlugin)

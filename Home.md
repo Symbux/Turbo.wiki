@@ -58,16 +58,16 @@ A list of available features:
 
 | Feature | Description |
 |---------|-------------|
-| [Controllers](wiki/Controllers) | Controllers are used to handle requests from a service, with the ability to use the same controller to serve many services. |
-| [Middleware](wiki/Middleware) | Middleware can be applied to controllers for authentication and authorization validation, like managing CORS, or IP blacklisting, alongside checking a token/login status for a user. |
-| [Autowire](wiki/Autowire) | The engine offers built-in autowiring for framework modules, like plugins, controllers, fibres, providers, tasks, and more. |
-| [Plugins](wiki/Plugins) | Plugins are used to extend the engine with new functionality, like adding new services (i.e. Discord bots), or more generic functionality. |
-| [Tasks](wiki/Tasks) | Tasks are used to run tasks based on a cron-style syntax, these can be used to run tasks on a schedule, or to run tasks as needed. |
-| [Fibres](wiki/Fibres) | Fibres are classes, that proxy exposed methods into a thread, allowing them to run in parallel but also freeing up your main thread for running intensive operations. |
-| [Authentication](wiki/Authentication) | Built in authentication decorators can be applied to a controller method to do checks against middleware set authentication data. |
-| [Registry](wiki/Registry) | The engine provides a registry for storing data, this can be used to store data in memory, alongside the registry stores all modules that have been loaded into the engine. |
-| [Services](wiki/Services) | Services are classes that provide a service which can call controllers, and methods to run business logic, for example the HttpPlugin comes with a HttpService that sets up and manages an Express application, usually we suggest setting services up as plugins, see the source code `src/plugin/http` as an example. |
-| [Dependecy Injection](wiki/Injection) | We use a custom dependency injection library called [@symbux/injector](https://github.com/Symbux/Injector) to handle dependency injection for modules. |
+| [Controllers](Controllers) | Controllers are used to handle requests from a service, with the ability to use the same controller to serve many services. |
+| [Middleware](Middleware) | Middleware can be applied to controllers for authentication and authorization validation, like managing CORS, or IP blacklisting, alongside checking a token/login status for a user. |
+| [Autowire](Autowire) | The engine offers built-in autowiring for framework modules, like plugins, controllers, fibres, providers, tasks, and more. |
+| [Plugins](Plugins) | Plugins are used to extend the engine with new functionality, like adding new services (i.e. Discord bots), or more generic functionality. |
+| [Tasks](Tasks) | Tasks are used to run tasks based on a cron-style syntax, these can be used to run tasks on a schedule, or to run tasks as needed. |
+| [Fibres](Fibres) | Fibres are classes, that proxy exposed methods into a thread, allowing them to run in parallel but also freeing up your main thread for running intensive operations. |
+| [Authentication](Authentication) | Built in authentication decorators can be applied to a controller method to do checks against middleware set authentication data. |
+| [Registry](Registry) | The engine provides a registry for storing data, this can be used to store data in memory, alongside the registry stores all modules that have been loaded into the engine. |
+| [Services](Services) | Services are classes that provide a service which can call controllers, and methods to run business logic, for example the HttpPlugin comes with a HttpService that sets up and manages an Express application, usually we suggest setting services up as plugins, see the source code `src/plugin/http` as an example. |
+| [Dependecy Injection](Injection) | We use a custom dependency injection library called [@symbux/injector](https://github.com/Symbux/Injector) to handle dependency injection for modules. |
 
 <br>
 
@@ -75,8 +75,8 @@ A list of available features:
 
 | Plugin | Description |
 | --- | --- |
-| [HttpPlugin](wiki/Plugins/Http) | The built-in HTTP plugin is based off of [Express](https://www.npmjs.com/package/express). |
-| [WsPlugin](wiki/Plugins/Ws) | The built-in WS plugin is based off of [Express-WS](https://www.npmjs.com/package/express-ws), will initialise an express server if the HttpPlugin is not initialised. |
+| [HttpPlugin](Plugins/Http) | The built-in HTTP plugin is based off of [Express](https://www.npmjs.com/package/express). |
+| [WsPlugin](Plugins/Ws) | The built-in WS plugin is based off of [Express-WS](https://www.npmjs.com/package/express-ws), will initialise an express server if the HttpPlugin is not initialised. |
 
 <br>
 
@@ -86,8 +86,8 @@ A list of available features:
 
 ## Future Development
 
-* [ORM](https://www.npmjs.com/package/@symbux/orm) - An ORM for data management in MongoDB and MySQL (unreleased & not finished).
-* [DiscordPlugin](wiki/Future/Discord) - A discord plugin, that offers SSO (single sign on) to discord with built-in bot support using the new slash commands.
-* [Turbo CLI](wiki/Future/Cli) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
-* [UiPlugin](wiki/Future/Ui) - A pre-built Vue based SSR framework for writing user interfaces for the framework (allowing other plugins to extend it).
-* [AuctionPlugin](wiki/Future/Auction) - A plugin to support auction systems, using commission, timed, and live bidding (Extends UI Plugin).
+* [ORM](Future/Orm) - An ORM for data management in MongoDB and MySQL (unreleased & not finished).
+* [DiscordPlugin](Future/Discord) - A discord plugin, that offers SSO (single sign on) to discord with built-in bot support using the new slash commands.
+* [Turbo CLI](Future/Cli) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
+* [UiPlugin](Future/Ui) - A pre-built Vue based SSR framework for writing user interfaces for the framework (allowing other plugins to extend it).
+* [AuctionPlugin](Future/Auction) - A plugin to support auction systems, using commission, timed, and live bidding (Extends UI Plugin).

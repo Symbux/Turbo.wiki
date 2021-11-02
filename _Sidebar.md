@@ -17,8 +17,8 @@
 * [WsPlugin](WsPlugin)
 ### Future Plans
 
-* [ORM](OrmPlugin)
+* [ORM](ORM)
 * [DiscordPlugin](DiscordPlugin)
-* [Turbo CLI](CliPlugin)
+* [Turbo CLI](TurboCLI)
 * [UiPlugin](UiPlugin)
 * [AuctionPlugin](AuctionPlugin)

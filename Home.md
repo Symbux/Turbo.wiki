@@ -86,8 +86,8 @@ A list of available features:
 
 ## Future Development
 
-* [ORM](OrmPlugin) - An ORM for data management in MongoDB and MySQL (unreleased & not finished).
+* [ORM](ORM) - An ORM for data management in MongoDB and MySQL (unreleased & not finished).
 * [DiscordPlugin](DiscordPlugin) - A discord plugin, that offers SSO (single sign on) to discord with built-in bot support using the new slash commands.
-* [Turbo CLI](CliPlugin) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
+* [Turbo CLI](TurboCLI) - A command line interface for Turbo, to install plugins, boilerplate plugin projects and automate building and deploying Turbo applications.
 * [UiPlugin](UiPlugin) - A pre-built Vue based SSR framework for writing user interfaces for the framework (allowing other plugins to extend it).
 * [AuctionPlugin](AuctionPlugin) - A plugin to support auction systems, using commission, timed, and live bidding (Extends UI Plugin).

@@ -9,6 +9,8 @@ of the service you want to add a middleware for, from here you use the decorator
 `@Auth.Use(middlewareClass)` on the controller class, this will tell the framework to use
 the middleware class when the controller is called for all route methods inside.
 
+> See the [Middlewares](Middlewares) page for using middleware in your controller.
+
 <br>
 
 ## Example Middleware (HttpPlugin)

@@ -6,7 +6,7 @@ authentication for that request, like calling an external database, or verifying
 a token. When it comes to doing access control and route management, you can
 use the wide range of decorators available to do this.
 
-> The middleware `handle` method should be async, see [Middlewares](wiki/Middlewares) for mor information.
+> The middleware `handle` method should be async, see [Middlewares](wiki/Middlewares) for more information.
 
 <br>
 

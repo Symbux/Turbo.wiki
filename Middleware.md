@@ -24,7 +24,10 @@ import { Middleware, Http, AbstractMiddleware } from '../../src';
 export default class DemoAuthMiddleware extends AbstractMiddleware implements Http.IMiddleware {
 	public async handle(context: Http.Context): Promise<boolean> {
 		context.setAuth({ user: 'public', email: 'noreply@example.com', roles: ['admin'] });
-		return false;
+
+		// We return true, saying that we should continue, returning false
+		// means we want to stop processing for this route.
+		return true;
 	}
 }
 ```
@@ -50,11 +53,11 @@ any types here, otherwise you will be given the wrong type hinting):
 ```typescript
 import { Middleware, Http, AbstractMiddleware } from '../../src';
 
-@Middleware('global.middleware', { priority: 1 }, true)
+@Middleware('global.middleware', { /* Options */ }, true)
 export default class GlobalMiddleware extends AbstractMiddleware {
 	public async handle(context: any): Promise<boolean> {
 		context?.setAuth({ user: 'public', email: 'noreply@example.com', roles: ['admin'] });
-		return false;
+		return true;
 	}
 }
 ```
@@ -70,11 +73,11 @@ for the HttpPlugin it is `http` and for the WsPlugin it is `ws`, see below:
 ```typescript
 import { Middleware, Http, AbstractMiddleware } from '../../src';
 
-@Middleware('http.middleware', { priority: 1 }, 'http')
+@Middleware('http.middleware', { /* Options */ }, 'http')
 export default class HttpServiceMiddleware extends AbstractMiddleware implements Http.IMiddleware {
 	public async handle(context: Http.Context): Promise<boolean> {
 		context.setAuth({ user: 'public', email: 'noreply@example.com', roles: ['admin'] });
-		return false;
+		return true;
 	}
 }
 ```

@@ -10,6 +10,7 @@
 * [Registry](Registry)
 * [Services](Services)
 * [Dependecy Injection](Injection)
+* [Translations (i18n)](Translations)
 
 ### Plugins
 

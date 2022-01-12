@@ -7,6 +7,8 @@ Fibres are useful for things like:
 * Bulk processing (like sending emails),
 * I/O-intensive operations (like scanning and processing files),
 
+> **NOTE** - Fibres do not have access to anything like providers, etc, you can still import anything though.
+
 ## Usage
 
 ```typescript

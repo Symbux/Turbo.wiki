@@ -24,3 +24,5 @@ export default class MemoryTask implements ITask {
 	}
 }
 ```
+
+> All tasks will notify you how long they have taken, this allows you to track timings for server issues, we shall soon be offering a debug mode that allows you to track all operations of the Turbo framework and their timings.

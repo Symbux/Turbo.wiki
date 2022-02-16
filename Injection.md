@@ -34,19 +34,31 @@ export class BusinessLogic {
 
 ## Built-in Provides
 
-Below is a list of built in provides, these are the ones that are automatically addded
+Below is a list of built in provides, these are the ones that are automatically added
 when the engine starts. These are the ones that are active instances, things like the
 `FibreManager` class is static, and can be imported and called as is.
 
 | Name | Description | Type |
 |------|-------------|------|
-| `engine.core` | The main instance of the Turbo engine. | `Engine` |
-| `engine.options` | The options object used to start the engine. | `IOptions` |
-| `engine.auth` | The authentication manager instance. | `Authentication` |
-| `engine.autowire` | The autowire class instance. | `Autowire` |
-| `engine.runner` | The task runner class instance. | `Runner` |
-| `engine.services` | The services manager class instance. | `Services` |
-| `engine.plugin.http` | The instance of the HttpPlugin's service. | `Http.Service` |
-| `engine.plugin.http.options` | The HttpPlugin's options. | `Http.IOptions` |
-| `engine.plugin.ws` | The instance of the WsPlugin's service. | `Ws.Service` |
-| `engine.plugin.ws.options` | The WsPlugin's options. | `Ws.IOptions` |
+| `turbo.core` | The main instance of the Turbo engine. | `Engine` |
+| `turbo.options` | The options object used to start the engine. | `IOptions` |
+| `turbo.auth` | The authentication manager instance. | `Authentication` |
+| `turbo.autowire` | The autowire class instance. | `Autowire` |
+| `turbo.runner` | The task runner class instance. | `Runner` |
+| `turbo.registry` | The registry class instance. | `Registry` |
+| `turbo.services` | The services manager class instance. | `Services` |
+| `turbo.translator` | The translator class instance. | `Translator` |
+| `tp.http` | The instance of the HttpPlugin's service. | `Http.Service` |
+| `tp.http.options` | The HttpPlugin's options. | `Http.IOptions` |
+| `tp.ws` | The instance of the WsPlugin's service. | `Ws.Service` |
+| `tp.ws.options` | The WsPlugin's options. | `Ws.IOptions` |
+
+
+## Library Injects
+
+Some of the libraries we use will also have classes that we re-export/add meta data
+into, and then we shall provide them, so they can be imported; a good example is the
+Prisma client.
+
+| `PrismaClient` | An instance of the prisma client. | `PrismaClient` |
+

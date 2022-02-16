@@ -3,6 +3,8 @@ certain things at specific times (based on cron expressions) allowing you to run
 daily cleanups of a database, or sending a daily report to a mailing list. You can
 of course import and use fibres in this context for more CPU-intensive work.
 
+> All tasks will notify you how long they have taken, this allows you to track timings for server issues, we shall soon be offering a debug mode that allows you to track all operations of the Turbo framework and their timings.
+
 > Has full application scope, unlike fibres.
 
 ```typescript
@@ -24,5 +26,3 @@ export default class MemoryTask implements ITask {
 	}
 }
 ```
-
-> All tasks will notify you how long they have taken, this allows you to track timings for server issues, we shall soon be offering a debug mode that allows you to track all operations of the Turbo framework and their timings.

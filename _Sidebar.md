@@ -11,7 +11,7 @@
 * [Services](Services)
 * [Dependecy Injection](Injection)
 * [Translations (i18n)](Translations)
-* [Safe Quit] (SafeQuit)
+* [Safe Quit](SafeQuit)
 
 ### Plugins
 

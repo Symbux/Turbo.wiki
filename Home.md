@@ -14,6 +14,8 @@
 
 The Turbo engine is a command-based framework for building API (and web) based applications using either built-in plugins or community/custom ones.
 
+> This framework documentation is not always correct, please refer to code/types for more information or the demo in the actual repository.
+
 <br>
 
 ---

@@ -81,7 +81,7 @@ Turbo comes with tons of great features and core plugins out of the box includin
 Below are all the options.
 
 | Name | Description | Default |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | `autowire` | Whether to enable autowire for auto-scanning and discovering modules. | `false` |
 | `folders` | Custom array of folders to scan, used with `scanFoldersOnly`. | `undefined` |
 | `scanFoldersOnly` | Whether to use the `folders` array for autowire to scan, rather than the project directory. | `false` |

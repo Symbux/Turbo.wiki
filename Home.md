@@ -71,3 +71,27 @@ Turbo comes with tons of great features and core plugins out of the box includin
 </p>
 
 <br>
+
+---
+
+<br>
+
+## Options
+
+Below are all the options.
+
+| Name | Description | Default |
+| --- | --- | --- | --- |
+| `autowire` | Whether to enable autowire for auto-scanning and discovering modules. | `false` |
+| `folders` | Custom array of folders to scan, used with `scanFoldersOnly`. | `undefined` |
+| `scanFoldersOnly` | Whether to use the `folders` array for autowire to scan, rather than the project directory. | `false` |
+| `translations` | The path to the translations folders. | `undefined` |
+| `database` | Whether to enable the Prisma ORM for database connectivity. | `false` |
+| `logger` | A custom logger that implements the `ILogger` interface. | `undefined` |
+| `logLevels` | An array of the default log levels to log. | `['info', 'warn', 'error']` |
+| `basepath.*` | If your project uses different folders from `/src` for source code, and `/dist` for production code, use this to define the correct paths. | `undefined` |
+| `basepath.source` | Folder path to source code, use if not standard `/src` only. | `undefined` |
+| `basepath.compiled` | Folder path to compiled code, use if not standard `/dist` only. | `undefined` |
+| `errors.*` | Custom handling of errors (exceptions). | `undefined` |
+| `errors.handler` | A function that accepts an error parameter, can be sync or async. | `undefined` |
+| `errors.continue` | A boolean of whether to continue running after an uncaughtException is called. | `false` |

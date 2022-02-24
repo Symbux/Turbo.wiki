@@ -1,14 +1,16 @@
 The autowire module is a simple way to automatically register and intialise
 your controllers, services, tasks, fibres, etc.
 
-The autowire module has a series of built-in folders that it will scan on
+The autowire module will scan for `.ts` files in your `/src` folder on
 bootup (if enabled) and will attempt to import, register and initialise them,
 currently plugins must be registered manually due to the differences in the
 way they are handled.
 
-By default autowire will look at the `src/` folder in your project and then
-scan them folders with the defined folder list, if you need a different base
-path, then see the `Custom base path` section.
+Autowire will attempt to load the exported classes from the file, this will
+consist of loading the `default` or the first available class exported from
+the file, once done it will read any metadata on the class to determine if
+firstly it's an engine module and then it will pass it to the engine's register
+service which will register it with the engine.
 
 To enable autowiring, simply define `autowire: true` in your engine config,
 see below:
@@ -22,55 +24,38 @@ const engine = new Engine({
 });
 ```
 
-<br>
-
-## Pre-defined folders
-
-Below are the pre-defined folders that the autowire module will look at:
-
-* fibre / fibres
-* controller / controllers
-* provider / providers
-* task / tasks
-* service / services
+> If you decide not to use autowire please be aware that providers may not be
+available as they will need to be manually imported.
 
 <br>
 
-## Custom base path
+## Scanning specific folders
 
-By default, the autowire module will check the folders, in the `src/` directory,
-if you need a different path, then you can pass a different base path, to do this,
-simply define the `basepath` field in the engine config, like so:
+Sometimes you may not want autowire to scan all folders in your `/src` folder, to
+do this, you can define a list of folders to scan in your engine config, and then
+tell the engine to only scan defined folders, to do this you do:
 
 ```typescript
 import { Engine } from '@symbux/turbo';
 import { resolve } from 'path';
 
 const engine = new Engine({
+	// ...
 	autowire: true,
-	basepath: resolve('./demo'),
-	...
+	scanFoldersOnly: true,
+	folders: [
+		resolve(__dirname, './src/controllers'),
+	],
+	// ...
 });
 ```
 
-<br>
-
-## Adding your own folders
-
-Of course, you may want to use your own folders, that's fine! To do so, you
-simply need to add them to the `folders` property of your engine config:
-
-> Folders should be relative to the `src/` (or overridden `basepath`) directory.
+Please be aware this will also affect the injection modules, because autowire scans
+all folders in the project, it automatically loads all modules in the `/src` into memory
+which will trigger the DI module to pickup and register the modules, if you want to
+use autowire to only scan a specific folder, you will need to define the providers in
+the folders list, or import them directly like so:
 
 ```typescript
-import { Engine } from '@symbux/turbo';
-
-const engine = new Engine({
-	autowire: true,
-	folders: [
-		'path/to/my/folder',
-		'path/to/another/folder',
-	],
-	...
-});
+import './some/path/to/some/provider';
 ```

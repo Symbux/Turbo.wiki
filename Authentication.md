@@ -19,7 +19,7 @@ There are various decorators for authentication, the below list has the current 
 | `@Auth.Use(Middleware)` | This decorator is a class decorator and should be applied to the controller class, you will then pass it the middleware you want it to run, this will be run for all route methods inside. __Note: This is the middleware class constructor, not the instance.__ |
 | `@Auth.Authenticated()` | This decorator will make sure that the user has an auth object. |
 | `@Auth.Has('propertyName')` | This decorator will make sure that the user has the property `propertyName` in the returned auth object. |
-| `@Auth.InArray('propertyName','value')` | This decorator will make sure that the auth object will contain an array called `propertyName` and that the value `value` will be in that array. |
+| `@Auth.InArray('propertyName','value')` | This decorator will make sure that the auth object will contain an array called `propertyName` and that the value `value` (value can also be array and it will check if at least one is in the array) will be in that array. |
 | `@Auth.Is('propertyName','value')` | This decorator will make sure that the auth object will contain a property called `propertyName` and that the value `value` will be the same as the value of that property. |
 | `@Auth.Custom(func)` | This decorator takes a custom function to verify, as of course we can't catch all edge cases, see the `Custom Checks` section below. |
 

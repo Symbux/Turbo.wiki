@@ -12,6 +12,9 @@
 * [Dependecy Injection](Injection)
 * [Translations (i18n)](Translations)
 * [Safe Quit](SafeQuit)
+* [Exception Handling](ExceptionHandling)
+* [Event Listener](EventListener)
+* [Custom Logger](CustomLogger)
 
 ### Plugins
 
@@ -20,10 +23,9 @@
 ### Future Plans
 
 * [ORM](ORM)
-* [DiscordPlugin](DiscordPlugin)
+* [Discord Plugin](https://github.com/Symbux/Turbo-Discord)
 * [Turbo CLI](TurboCLI)
 * [UiPlugin](UiPlugin)
-* [AuctionPlugin](AuctionPlugin)
 
 ### Resources
 

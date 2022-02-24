@@ -9,3 +9,5 @@ install plugins, create custom controllers, and more.
 * Bootstrap and setup plugins for development.
 * Create default controllers.
 * Publish plugins to the turbo registry.
+
+> This project is yet to start development.

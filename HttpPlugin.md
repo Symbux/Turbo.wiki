@@ -39,7 +39,18 @@ engine.use(new HttpPlugin({
 
 Available options below.
 
-| Name | Type | Default | Description |
-|------|------|---------|-------------|
-| `port` | `number` | `null` | The port to listen on. |
-| `host` | `string` | `null` | The host to listen on. |
+| Name | Type | Default | Description | Required |
+| --- | --- | --- | --- | --- |
+| `port` | `number` | `null` | The port to listen on. | ✅ |
+| `host` | `string` | `null` | The host to listen on. | ❎ |
+| `static` | `Array<IOptionsStaticItem>` | `[]` | ❎ |
+| `cache` | `ICache` | `undefined` | A cache library that implements `Http.ICache`. | ❎ |
+| `uploads.enabled` | `boolean` | `false` | Whether to enable automatic file upload. | ❎ |
+| `uploads.maxFileSize` | `number` | `52428800` (50MB) | Max file upload size. | ❎ |
+| `uploads.tempFileDir` | `string` | `/tmp` | The location of uploaded files. | ❎ |
+| `uploads.debug` | `boolean` | `false` | Outputs debug information from the plugin for the upload middleware. | ❎ |
+| `uploads.uploadTimeout` | `number` | `undefined` | Timeout for uploading. | ❎ |
+| `security.trustProxy` | `Array<string>` | `undefined` | Array of trusted proxies. | ❎ |
+| `security.disablePoweredBy` | `boolean` | `true` | Disables the "powered-by" header. | ❎ |
+| `security.enableHelmet` | `boolean` | `false` | Enables the [Helmet](https://www.npmjs.com/package/helmet) security middleware for express. | ❎ |
+| `security.helmetOptions` | `Record<string, any>` | `undefined` | Any options for helmet to be forwarded to the express plugin. | ❎ |

@@ -1,7 +1,7 @@
 You may use a different logger, for this project we did not include
 a common logging library due to how big they are in most cases, but
 if you need to use a different logging library, you can create a wrapper
-that supports the ILogger interface (exported by Turbo) and then map up
+that implements the `ILogger` interface (exported by Turbo) and then map up
 the functions, an example of the custom logger structure:
 
 ```typescript

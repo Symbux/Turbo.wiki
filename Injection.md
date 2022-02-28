@@ -60,7 +60,7 @@ Some of the libraries we use will also have classes that we re-export/add meta d
 into, and then we shall provide them, so they can be imported; a good example is the
 Prisma client.
 
-**Note:** Please import from the package from the turbo engine, for example:
+**Note:** Please import from the providing package, for example:
 ```typescript
 import { PrismaClient } from '@symbux/turbo';
 ```

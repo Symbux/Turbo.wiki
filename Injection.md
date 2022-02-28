@@ -12,6 +12,7 @@ Documentation over at the [Symbux Injector](https://github.com/Symbux/Injector#r
 
 ```typescript
 import { Provide, Inject } from '@symbux/injector';
+```
 
 @Provide() // Give it a name instead of using class name.
 export class NumberHelper {

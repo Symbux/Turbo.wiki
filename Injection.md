@@ -12,7 +12,6 @@ Documentation over at the [Symbux Injector](https://github.com/Symbux/Injector#r
 
 ```typescript
 import { Provide, Inject } from '@symbux/injector';
-```
 
 @Provide() // Give it a name instead of using class name.
 export class NumberHelper {
@@ -63,7 +62,8 @@ Prisma client.
 
 **Note:** Please import from the package from the turbo engine, for example:
 ```typescript
-import { PrismaClient } from '
+import { PrismaClient } from '@symbux/turbo';
+```
 
 | Name | Description | Type | Example |
 | --- | --- | --- | --- |

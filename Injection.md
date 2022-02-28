@@ -60,5 +60,7 @@ Some of the libraries we use will also have classes that we re-export/add meta d
 into, and then we shall provide them, so they can be imported; a good example is the
 Prisma client.
 
-| `PrismaClient` | An instance of the prisma client. | `PrismaClient` |
+| Name | Description | Type | Example |
+| --- | --- | --- | --- |
+| `PrismaClient` | An instance of the Prisma client. | `PrismaClient` | `@Inject() private prisma!: PrismaClient` |
 

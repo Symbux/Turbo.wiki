@@ -65,7 +65,7 @@ Prisma client.
 import { PrismaClient } from '@symbux/turbo';
 ```
 
-| Name | Description | Type | Example |
-| --- | --- | --- | --- |
-| `PrismaClient` | An instance of the Prisma client. | `PrismaClient` | ```@Inject() private prisma!:\n PrismaClient``` |
+| Name | Description | Type | Provided By | Example |
+| --- | --- | --- | --- | --- |
+| `PrismaClient` | An instance of the Prisma client. | `PrismaClient` | `@symbux/turbo` | ```@Inject() private prisma!: PrismaClient``` |
 

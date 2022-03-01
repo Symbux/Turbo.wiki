@@ -17,16 +17,17 @@ The Turbo engine is a command-based framework for building API (and web) based a
 **Documentation**
 To access the documentation, please use the sidebar for a list of features.
 
+<p align="center">
+	<a href="https://discord.gg/3YuNTEMJey" target="_blank">
+		<img width="100" src="https://discord.com/assets/cb48d2a8d4991281d7a6a95d2f58195e.svg">
+		<p align="center">We are on Discord!</p>
+	</a>
+</p>
+
 <br>
 
 Not sure how to get started? We have created a boilerplate project you can use to get your started that is pre-setup with Turbo, Prisma ORM, and MongoDB setup as a single node replica, alongside a frontend setup for Vue 3 and Vite.
 
-<p align="center">
-	<a href="https://discord.gg/3YuNTEMJey" target="_blank">
-		<img width="200" src="https://discord.com/assets/cb48d2a8d4991281d7a6a95d2f58195e.svg">
-		<p align="center">We are on Discord!</p>
-	</a>
-</p>
 
 [Turbo Starter](https://github.com/Symbux/Turbo-Starter)
 > The Turbo Starter project is currently being updated ready for the v1 release with examples of all functionality.

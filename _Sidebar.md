@@ -18,14 +18,14 @@
 
 ### Plugins
 
-* [HttpPlugin](HttpPlugin)
-* [WsPlugin](WsPlugin)
+* [HttpPlugin](HttpPlugin) - Built-In
+* [WsPlugin](WsPlugin) - Built-In
+* [DiscordPlugin](https://github.com/Symbux/Turbo-Discord) - External
+* [VitePlugin](https://github.com/Symbux/Turbo-Vite) - External
+
 ### Future Plans
 
-* [ORM](ORM)
-* [Discord Plugin](https://github.com/Symbux/Turbo-Discord)
 * [Turbo CLI](TurboCLI)
-* [UiPlugin](UiPlugin)
 
 ### Resources
 

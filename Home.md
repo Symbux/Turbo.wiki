@@ -19,10 +19,6 @@ To access the documentation, please use the sidebar for a list of features.
 
 <br>
 
----
-
-<br>
-
 Not sure how to get started? We have created a boilerplate project you can use to get your started that is pre-setup with Turbo, Prisma ORM, and MongoDB setup as a single node replica, alongside a frontend setup for Vue 3 and Vite.
 
 <p align="center">

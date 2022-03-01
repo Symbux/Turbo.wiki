@@ -29,6 +29,7 @@
 
 ### Resources
 
+* Got an issue? Join our [Discord](https://discord.gg/3YuNTEMJey)
 * Need your own plugin? [Contact Me](https://symbux.dev/contact)
 * Have an idea? [Let's Discuss](https://github.com/Symbux/Turbo/discussions/categories/ideas)
 * Want to support me? [Buy me a coffee](https://www.paypal.com/biz/fund?id=N43MLL9KTX3LG)

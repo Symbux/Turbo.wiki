@@ -14,6 +14,11 @@ this [guide](Controllers) about controllers.
 * Multiple method decorators for routes, like GET, POST, PUT, DELETE, etc.
 * A middleware interface for authentication.
 * Context and response objects for accessing request/response data.
+* GZIP and deflate support provided by [compression](https://www.npmjs.com/package/compression).
+* CORS/CSP and other security related support provided by [helmet](https://www.npmjs.com/package/helmet).
+* File upload support which is pre-configured, see options below (default is disabled).
+* Cache support with generic wrapper, you can support [LRU](https://www.npmjs.com/package/lru) and other variants by adding a new cache wrapper.
+* Http catch decorator to allow catching all errors and handling gracefully.
 
 <br>
 
@@ -54,3 +59,5 @@ Available options below.
 | `security.disablePoweredBy` | `boolean` | `true` | Disables the "powered-by" header. | ❎ |
 | `security.enableHelmet` | `boolean` | `false` | Enables the [Helmet](https://www.npmjs.com/package/helmet) security middleware for express. | ❎ |
 | `security.helmetOptions` | `Record<string, any>` | `undefined` | Any options for helmet to be forwarded to the express plugin. | ❎ |
+| `compression.enabled` | `boolean` | `false` | Enable the [compression](https://www.npmjs.com/package/compression) library for gzip support | ❎ |
+| `compression.options` | `CompressionOptions` | `undefined` | Options are passed directly to the [compression](https://www.npmjs.com/package/compression) library. | ❎ | 

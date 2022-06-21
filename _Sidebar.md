@@ -18,10 +18,12 @@
 
 ### Plugins
 
-* [HttpPlugin](HttpPlugin) - Built-In
-* [WsPlugin](WsPlugin) - Built-In
-* [DiscordPlugin](https://github.com/Symbux/Turbo-Discord) - External
-* [VitePlugin](https://github.com/Symbux/Turbo-Vite) - External
+* [HTTP Plugin](HttpPlugin) - Built-In
+* [WS Plugin](WsPlugin) - Built-In
+* [Discord Plugin](https://github.com/Symbux/Turbo-Discord) - External
+* [Vite Plugin](https://github.com/Symbux/Turbo-Vite) - External
+* [Inspect Plugin](InspectPlugin) - External
+* [CLI Plugin](CliPlugin) - External
 
 ### Future Plans
 

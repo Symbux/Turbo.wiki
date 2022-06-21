@@ -21,6 +21,7 @@ import { AbstractController, Http } from '@symbux/turbo';
 export default class HomeController extends AbstractController {
 
 	@Http.Get('/')
+	@Http.Catch(e => new Http.Response(404, 'Not Found'))
 	public async index(): Promise<Http.Response> {
 		return new Http.Response(200, {
 			message: 'Hello, World!',
@@ -34,6 +35,10 @@ comes from the Http plugin, and is used to define the class as a controller for
 the that plugin, alongside the argument is the controller namespaced path, in the
 above example this is `/`, so all methods defined in the controller will be namespaced
 with the `/`.
+
+Additionally with the latest update notice the `@Http.Catch` decorator which can be
+applied to any http method route, which will add an additional catch for any method
+endpoints to return with a useful error message, instead of a 500 which is the default.
 
 The second decorator, also coming from the Http plugin, is used to define the method
 as a GET request, for the given path, the Http plugin offers methods for all common
